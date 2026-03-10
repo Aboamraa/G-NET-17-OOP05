@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Session 10", "Session 10\Session 10.csproj", "{4B00327A-9ED1-4EC9-B52D-AD95D2300154}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Movie Ticket Booking System", "Movie Ticket Booking System\Movie Ticket Booking System.csproj", "{CBF3DA5C-0527-4E0A-BDDA-8E24E7E2DD30}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4B00327A-9ED1-4EC9-B52D-AD95D2300154}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4B00327A-9ED1-4EC9-B52D-AD95D2300154}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4B00327A-9ED1-4EC9-B52D-AD95D2300154}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4B00327A-9ED1-4EC9-B52D-AD95D2300154}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CBF3DA5C-0527-4E0A-BDDA-8E24E7E2DD30}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CBF3DA5C-0527-4E0A-BDDA-8E24E7E2DD30}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CBF3DA5C-0527-4E0A-BDDA-8E24E7E2DD30}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CBF3DA5C-0527-4E0A-BDDA-8E24E7E2DD30}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {71BD1A3F-3B48-4CDC-9595-C9ACD1DA85D9}
+	EndGlobalSection
+EndGlobal
